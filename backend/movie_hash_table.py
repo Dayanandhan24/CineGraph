@@ -12,7 +12,8 @@ class MovieHashTable:
         "Title",
         "Genres",
         "Release_Year",
-        "Demo_Rating"
+        "Demo_Rating",
+        "Poster_Path"
     ]
 
     def __init__(self, dataset_path=None):
@@ -76,12 +77,23 @@ class MovieHashTable:
         if not math.isfinite(rating) or not 0 <= rating <= 10:
             raise ValueError("Rating must be between 0 and 10.")
 
+        poster_path = str(
+            data.get(
+                "poster_path",
+                data.get("Poster_Path", "")
+            )
+        ).strip().replace("\\", "/")
+
+        if not poster_path:
+            poster_path = "static/images/posters/placeholder.png"
+
         return {
             "movie_id": movie_id,
             "title": title,
             "genres": genres,
             "release_year": year,
-            "rating": rating
+            "rating": rating,
+            "poster_path": poster_path
         }
 
     # Load movies from CSV into Hash Table
@@ -186,7 +198,8 @@ class MovieHashTable:
                         "Title": movie["title"],
                         "Genres": "|".join(movie["genres"]),
                         "Release_Year": movie["release_year"],
-                        "Demo_Rating": movie["rating"]
+                        "Demo_Rating": movie["rating"],
+                        "Poster_Path": movie["poster_path"]
                     })
 
             temp_path.replace(self.dataset_path)
@@ -329,6 +342,7 @@ class MovieHashTable:
             return None
 
         deleted_movie = self.get_movie(movie_id)
+        poster_path = deleted_movie.get("poster_path", "")
 
         updated_movies = self.movies.copy()
         del updated_movies[movie_id]
@@ -336,6 +350,14 @@ class MovieHashTable:
         self._save_to_csv(updated_movies)
 
         self.movies = updated_movies
+
+        if poster_path.startswith("static/images/posters/movie_"):
+            poster_file = (
+                self.dataset_path.parent
+                / poster_path
+            )
+            if poster_file.is_file():
+                poster_file.unlink()
 
         return deleted_movie
 

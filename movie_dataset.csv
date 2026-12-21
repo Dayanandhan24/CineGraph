@@ -1,21 +1,21 @@
-﻿Movie_ID,Title,Genres,Release_Year,Demo_Rating
-1,Ayan,Action|Thriller|Romance,2009,8.1
-2,Kanthaswamy,Action|Thriller,2009,6.3
-3,Vennila Kabadi Kuzhu,Sports|Drama,2009,7.8
-4,7aum Arivu,Sci-Fi|Action|Thriller,2011,6.6
-5,Mankatha,Action|Crime|Thriller,2011,7.9
-6,Pizza,Horror|Mystery|Thriller,2012,7.9
-7,Soodhu Kavvum,Comedy|Crime|Thriller,2013,8.0
-8,Biriyani,Comedy|Thriller,2013,5.7
-9,Neram,Comedy|Crime|Thriller|Romance,2013,7.5
-10,Jigarthanda,Crime|Drama|Comedy,2014,8.2
-11,Kaththi,Action|Drama|Thriller,2014,7.9
-12,Thani Oruvan,Action|Crime|Thriller,2015,8.1
-13,Dhuruvangal Pathinaaru,Crime|Mystery|Thriller,2016,8.2
-14,Theeran Adhigaaram Ondru,Action|Crime|Thriller,2017,8.2
-15,Vikram Vedha,Action|Crime|Thriller,2017,8.3
-16,96,Romance|Drama,2018,8.5
-17,Ratsasan,Crime|Mystery|Thriller,2018,8.3
-18,Asuran,Action|Drama,2019,8.4
-19,Master,Action|Thriller|Drama,2021,7.5
-20,Maharaja,Action|Crime|Thriller|Drama,2024,8.4
+﻿Movie_ID,Title,Genres,Release_Year,Demo_Rating,Poster_Path
+1,Ayan,Action|Thriller|Romance,2009,8.1,static/images/posters/movie_1.png
+2,Kanthaswamy,Action|Thriller,2009,6.3,static/images/posters/movie_2.png
+3,Vennila Kabadi Kuzhu,Sports|Drama,2009,7.8,static/images/posters/movie_3.png
+4,7aum Arivu,Sci-Fi|Action|Thriller,2011,6.6,static/images/posters/movie_4.png
+5,Mankatha,Action|Crime|Thriller,2011,7.9,static/images/posters/movie_5.png
+6,Pizza,Horror|Mystery|Thriller,2012,7.9,static/images/posters/movie_6.png
+7,Soodhu Kavvum,Comedy|Crime|Thriller,2013,8.0,static/images/posters/movie_7.png
+8,Biriyani,Comedy|Thriller,2013,5.7,static/images/posters/movie_8.png
+9,Neram,Comedy|Crime|Thriller|Romance,2013,7.5,static/images/posters/movie_9.png
+10,Jigarthanda,Crime|Drama|Comedy,2014,8.2,static/images/posters/movie_10.png
+11,Kaththi,Action|Drama|Thriller,2014,7.9,static/images/posters/movie_11.png
+12,Thani Oruvan,Action|Crime|Thriller,2015,8.1,static/images/posters/movie_12.png
+13,Dhuruvangal Pathinaaru,Crime|Mystery|Thriller,2016,8.2,static/images/posters/movie_13.png
+14,Theeran Adhigaaram Ondru,Action|Crime|Thriller,2017,8.2,static/images/posters/movie_14.png
+15,Vikram Vedha,Action|Crime|Thriller,2017,8.3,static/images/posters/movie_15.png
+16,96,Romance|Drama,2018,8.5,static/images/posters/movie_16.png
+17,Ratsasan,Crime|Mystery|Thriller,2018,8.3,static/images/posters/movie_17.png
+18,Asuran,Action|Drama,2019,8.4,static/images/posters/movie_18.png
+19,Master,Action|Thriller|Drama,2021,7.5,static/images/posters/movie_19.png
+20,Maharaja,Action|Crime|Thriller|Drama,2024,8.4,static/images/posters/movie_20.png

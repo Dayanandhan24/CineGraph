@@ -154,7 +154,8 @@ class MovieGraph:
                 "title": movie["title"],
                 "genres": list(movie["genres"]),
                 "release_year": movie["release_year"],
-                "rating": movie["rating"]
+                "rating": movie["rating"],
+                "poster_path": movie.get("poster_path", "")
             })
 
         edges = []
