@@ -1,21 +1,21 @@
-﻿Movie_ID,Title,Genres,Release_Year,Demo_Rating,Poster_File
-1,Ayan,Action|Thriller|Romance,2009,8.1,ayan.jpg
-2,Kanthaswamy,Action|Thriller,2009,6.3,kanthaswamy.jpg
-3,Vennila Kabadi Kuzhu,Sports|Drama,2009,7.8,vennila_kabadi_kuzhu.jpg
-4,7aum Arivu,Sci-Fi|Action|Thriller,2011,6.6,7aum_arivu.jpg
-5,Mankatha,Action|Crime|Thriller,2011,7.9,mankatha.jpg
-6,Pizza,Horror|Mystery|Thriller,2012,7.9,pizza.jpg
-7,Soodhu Kavvum,Comedy|Crime|Thriller,2013,8.0,soodhu_kavvum.jpg
-8,Biriyani,Comedy|Thriller,2013,5.7,biriyani.jpg
-9,Neram,Comedy|Crime|Thriller|Romance,2013,7.5,neram.jpg
-10,Jigarthanda,Crime|Drama|Comedy,2014,8.2,jigarthanda.jpg
-11,Kaththi,Action|Drama|Thriller,2014,7.9,kaththi.jpg
-12,Thani Oruvan,Action|Crime|Thriller,2015,8.1,thani_oruvan.jpg
-13,Dhuruvangal Pathinaaru,Crime|Mystery|Thriller,2016,8.2,dhuruvangal_pathinaaru.jpg
-14,Theeran Adhigaaram Ondru,Action|Crime|Thriller,2017,8.2,theeran_adhigaaram_ondru.jpg
-15,Vikram Vedha,Action|Crime|Thriller,2017,8.3,vikram_vedha.jpg
-16,96,Romance|Drama,2018,8.5,96.jpg
-17,Ratsasan,Crime|Mystery|Thriller,2018,8.3,ratsasan.jpg
-18,Asuran,Action|Drama,2019,8.4,asuran.jpg
-19,Master,Action|Thriller|Drama,2021,7.5,master.jpg
-20,Maharaja,Action|Crime|Thriller|Drama,2024,8.4,maharaja.jpg
+﻿Movie_ID,Title,Genres,Release_Year,Demo_Rating
+1,Ayan,Action|Thriller|Romance,2009,8.1
+2,Kanthaswamy,Action|Thriller,2009,6.3
+3,Vennila Kabadi Kuzhu,Sports|Drama,2009,7.8
+4,7aum Arivu,Sci-Fi|Action|Thriller,2011,6.6
+5,Mankatha,Action|Crime|Thriller,2011,7.9
+6,Pizza,Horror|Mystery|Thriller,2012,7.9
+7,Soodhu Kavvum,Comedy|Crime|Thriller,2013,8.0
+8,Biriyani,Comedy|Thriller,2013,5.7
+9,Neram,Comedy|Crime|Thriller|Romance,2013,7.5
+10,Jigarthanda,Crime|Drama|Comedy,2014,8.2
+11,Kaththi,Action|Drama|Thriller,2014,7.9
+12,Thani Oruvan,Action|Crime|Thriller,2015,8.1
+13,Dhuruvangal Pathinaaru,Crime|Mystery|Thriller,2016,8.2
+14,Theeran Adhigaaram Ondru,Action|Crime|Thriller,2017,8.2
+15,Vikram Vedha,Action|Crime|Thriller,2017,8.3
+16,96,Romance|Drama,2018,8.5
+17,Ratsasan,Crime|Mystery|Thriller,2018,8.3
+18,Asuran,Action|Drama,2019,8.4
+19,Master,Action|Thriller|Drama,2021,7.5
+20,Maharaja,Action|Crime|Thriller|Drama,2024,8.4
